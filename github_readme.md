@@ -26,12 +26,46 @@ ssh-keygen -t ed25519 -C "you@example.com"
 ```
 
 ## 常用命令速查
+
+### 📦 克隆与初始化
+- `git clone` - 将仓库克隆到新目录
+- `git init` - 创建空仓库或重新初始化现有仓库
+
+### 🔧 处理当前变更 (Work on the current change)
+- `git add` - 将文件内容添加到暂存区
+- `git mv` - 移动或重命名文件、目录或符号链接
+- `git restore` - 恢复工作区文件
+- `git rm` - 从工作区和索引中删除文件
+
+### 📜 查看历史和状态 (Examine the history and state)
+- `git bisect` - 使用二分查找找到引入 bug 的提交
+- `git diff` - 显示提交之间、提交和工作区之间的差异
+- `git grep` - 打印匹配模式的行
+- `git log` - 显示提交日志
+- `git show` - 显示各种类型的对象
+- `git status` - 显示工作区状态
+
+### 🌿 管理历史 (Grow, mark and tweak your common history)
+- `git branch` - 列出、创建或删除分支
+- `git commit` - 记录变更到仓库
+- `git merge` - 合并两个或多个开发历史
+- `git rebase` - 在另一个基础提示上重新应用提交
+- `git reset` - 重置当前 HEAD 到指定状态
+- `git switch` - 切换分支
+- `git tag` - 创建、列出、删除或验证带 GPG 签名的标签
+
+### 🤝 协作 (Collaborate)
+- `git fetch` - 从另一个仓库下载对象和引用
+- `git pull` - 从另一个仓库或本地分支获取并集成
+- `git push` - 更新远程引用及相关对象
+
+### 快速参考
 - 克隆仓库： `git clone git@github.com:username/repo.git`
 - 查看状态： `git status`
 - 暂存变更： `git add <file>` 或 `git add .`
 - 提交： `git commit -m "短描述"`
 - 推送： `git push origin <branch>`
-- 拉取更新： `git.pull origin main`
+- 拉取更新： `git pull origin main`
 - 查看历史： `git log --oneline --graph --all`
 - 临时保存： `git stash`
 - 删除本地分支： `git branch -d feature/xxx`
